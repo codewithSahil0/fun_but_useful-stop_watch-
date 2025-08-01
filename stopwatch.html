@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stopwatch</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 10vh;
+            padding: 0 10px;
+        }
+        #display {
+            font-size: 28vw;
+            margin-bottom: 5vh;
+            word-wrap: break-word;
+        }
+        button {
+            font-size: 5vw;
+            padding: 1vh 5vw;
+            margin: 0 3vw 3vh 3vw;
+            cursor: pointer;
+            min-width: 100px;
+            border: none;
+            border-radius: 8px;
+            background-color: #007BFF;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        @media (max-width: 480px) {
+            #display {
+                font-size: 25vw;
+            }
+            button {
+                display: block;
+                width: 80%;
+                margin: 0 auto 3vh auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="display">0</div>
+    <button id="stopBtn">Stop</button>
+    <button id="resetBtn">Reset</button>
+
+    <script src="stop_watch.js"></script>
+</body>
+</html>
